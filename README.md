@@ -1,5 +1,14 @@
 # Letter Decoder — Build 2036 prototype
 
+
+## Deploy the public browser demo
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FJaiAakash21%2FLetter-Decoder)
+
+The repository includes `vercel.json` and is ready for a static Vercel deployment. Select Other (no framework), leave the root directory at the repository root and deploy using the checked-in settings. **Live deployment URL: pending Vercel account authorization.** The deployed browser demo supports fictional samples, pasted text, TXT uploads, multilingual curated explanations, checklist, reply drafts and calendar exports. Photo/PDF OCR and optional Ollama run only on the local Python server; no notice content is sent to the hosted server.
+
+## Demo walkthrough
+[Judging demo sequence](docs/demo-walkthrough.md) — approximately one minute. The accompanying MP4 is supplied separately with the submission; no public video URL has been verified.
+
 ## Fast demo (no setup)
 Open `index.html` in a modern browser. Select PM-KISAN, switch to Tamil/Hindi, press Listen, complete checklist items, review the evidence and confirm the date, then export a calendar reminder. Five fictional notices are included. No internet or paid API needed for text demo; speech depends on installed browser/system voices. Portal links need internet.
 
