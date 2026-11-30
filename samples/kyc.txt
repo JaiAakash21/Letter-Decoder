@@ -1,0 +1,6 @@
+FICTIONAL DEMO NOTICE — NOT AN OFFICIAL DOCUMENT
+Bank KYC update reminder
+Reference: DEMO-KYC-002
+Your periodic KYC information is due for update.
+Please update your KYC by 20 December 2026.
+Contact your bank branch. Do not share your PIN or OTP.
