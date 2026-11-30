@@ -8,4 +8,7 @@
 6. Review the draft reply and confirm the date before exporting a calendar reminder.
 7. Close with the proposed evidence-grounded AI architecture. Distinguish the current rule-based MVP from future RAG and LLM verification.
 
-No real government notice, automated filing, public Vercel URL or hosted video is claimed.
+No real government notice or automated filing is claimed.
+
+- [Hosted prototype](https://letterdecoder-goodfellas.vercel.app/)
+- [Demo video folder](https://drive.google.com/drive/folders/108ozCQhiZJGRpUlOq4R9C6r4UZ-Ha1lH)
