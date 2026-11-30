@@ -1,0 +1,6 @@
+FICTIONAL DEMO NOTICE — NOT AN OFFICIAL DOCUMENT
+Electricity overdue payment warning
+Reference: DEMO-ELEC-004
+Outstanding balance: INR 850.
+Please clear the balance by 12 December 2026.
+Supply may be disconnected if the balance remains unpaid.
