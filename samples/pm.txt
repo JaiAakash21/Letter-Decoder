@@ -1,0 +1,7 @@
+FICTIONAL DEMO NOTICE — NOT AN OFFICIAL DOCUMENT
+PM-KISAN beneficiary status notification
+Reference: DEMO-PMK-001
+Reason: Aadhaar and bank account details do not match.
+Payment is on hold pending correction.
+Please submit corrected details by 15 December 2026.
+Contact the designated agriculture office for assistance.
